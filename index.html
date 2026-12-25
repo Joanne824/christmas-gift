@@ -894,462 +894,6 @@
 
     .sync-input {
       width: 100%;
-      her(--green);
-      color: #fff;
-      font-weight: 800;
-      font-size: 16px;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .user-label {
-      font-size: 11.5px;
-      color: var(--green-dark);
-      font-weight: 700;
-    }
-
-    .user-name {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--text-main);
-    }
-
-    .privacy-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: #fff;
-      border: 1px solid #b5decb;
-      color: var(--green-dark);
-      font-size: 11.5px;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    /* Zhuyin editor */
-    .field-label {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 13px;
-      font-weight: 800;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-
-    .zhuyin-input {
-      width: 100%;
-      min-height: 62px;
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
-      border: 2px solid #dfd1bd;
-      background: #fff;
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--red-dark);
-      outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
-      font-family: inherit;
-    }
-
-    .zhuyin-input:focus {
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(180, 35, 44, 0.14);
-    }
-
-    .helper-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin: 8px 0 10px;
-    }
-
-    .helper-text {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .toggle-link {
-      background: none;
-      border: none;
-      color: var(--green);
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      padding: 2px 4px;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-
-    /* Zhuyin Keypad */
-    .keypad {
-      background: #f6ede0;
-      border: 1px solid #e6d7c0;
-      border-radius: var(--radius-lg);
-      padding: 10px;
-      margin-bottom: 14px;
-    }
-
-    .keypad-group-title {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin: 4px 2px 5px;
-    }
-
-    .key-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-bottom: 6px;
-    }
-
-    .key-btn {
-      min-width: 34px;
-      height: 34px;
-      padding: 0 6px;
-      border-radius: 8px;
-      border: 1px solid #ddcbb2;
-      background: #fff;
-      color: var(--text-main);
-      font-size: 16px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 0 #e2d3be;
-      transition: transform 0.08s ease, background 0.12s ease;
-    }
-
-    .key-btn:active {
-      transform: translateY(1px);
-      background: var(--gold-soft);
-    }
-
-    .key-btn.action {
-      font-size: 12.5px;
-      padding: 0 10px;
-      background: #f1e4d0;
-      color: #5b4936;
-    }
-
-    .key-btn.clear {
-      background: var(--red-soft);
-      border-color: #f0bcbc;
-      color: var(--red-dark);
-      box-shadow: 0 2px 0 #eac2c2;
-    }
-
-    .btn-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      margin-top: 12px;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 9px;
-    }
-
-    .btn-row > .btn {
-      flex: 1;
-    }
-
-    /* Reveal screen */
-    .reveal-box {
-      border-radius: var(--radius-xl);
-      padding: 22px 18px;
-      text-align: center;
-      background: linear-gradient(160deg, #fff5e2 0%, #ffffff 55%, #fef0f0 100%);
-      border: 2px solid #e7c580;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 16px;
-    }
-
-    .reveal-tag {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--red);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      margin-bottom: 10px;
-    }
-
-    .reveal-caption {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin: 0 0 6px;
-    }
-
-    .reveal-recipient {
-      font-size: clamp(30px, 8vw, 38px);
-      font-weight: 900;
-      color: var(--red-dark);
-      margin: 4px 0 14px;
-      letter-spacing: 0.06em;
-    }
-
-    .reveal-zhuyin-card {
-      background: #fff;
-      border: 1.5px dashed #d7b269;
-      border-radius: var(--radius-lg);
-      padding: 14px 12px;
-      margin: 0 auto;
-    }
-
-    .reveal-zhuyin-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-
-    .reveal-zhuyin-text {
-      font-size: clamp(24px, 6.5vw, 32px);
-      font-weight: 800;
-      color: var(--green-dark);
-      letter-spacing: 0.16em;
-      word-break: break-all;
-      line-height: 1.45;
-    }
-
-    .secret-cover {
-      border-radius: var(--radius-xl);
-      padding: 26px 18px;
-      text-align: center;
-      background: linear-gradient(155deg, #1b4e38 0%, #123626 100%);
-      color: #fff8ec;
-      border: 2px solid #d4a64a;
-      margin-bottom: 16px;
-    }
-
-    .gift-emoji {
-      font-size: 52px;
-      line-height: 1.1;
-      margin-bottom: 10px;
-      display: inline-block;
-      animation: bounceGift 2.2s ease-in-out infinite;
-    }
-
-    @keyframes bounceGift {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      25% { transform: translateY(-6px) rotate(-4deg); }
-      75% { transform: translateY(-3px) rotate(4deg); }
-    }
-
-    .secret-cover h3 {
-      margin: 0 0 8px;
-      font-size: 20px;
-      font-weight: 800;
-    }
-
-    .secret-cover p {
-      margin: 0 0 18px;
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: rgba(255, 248, 236, 0.85);
-    }
-
-    .note-box {
-      padding: 11px 13px;
-      border-radius: var(--radius-md);
-      background: #f5efe4;
-      border: 1px solid #e6d7c0;
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: var(--text-muted);
-    }
-
-    .footer-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 4px 4px 0;
-    }
-
-    .footer-hint {
-      font-size: 11.5px;
-      color: rgba(255, 248, 236, 0.7);
-    }
-
-    /* Toast */
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 24px;
-      transform: translateX(-50%) translateY(24px);
-      background: #231f1b;
-      color: #fff8ec;
-      padding: 11px 18px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 700;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.22s ease, transform 0.22s ease;
-      z-index: 60;
-      max-width: 92vw;
-      text-align: center;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(8, 22, 16, 0.65);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      z-index: 50;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-card {
-      width: 100%;
-      max-width: 390px;
-      background: var(--card-bg);
-      border: 1.5px solid var(--card-border);
-      border-radius: var(--radius-xl);
-      padding: 22px 20px;
-      box-shadow: var(--shadow-lg);
-      text-align: center;
-      animation: fadeSlide 0.2s ease;
-    }
-
-    .modal-card h3 {
-      margin: 0 0 8px;
-      font-size: 19px;
-      font-weight: 800;
-    }
-
-    .modal-card p {
-      margin: 0 0 18px;
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--text-muted);
-    }
-
-    /* Drawing animation overlay */
-    .draw-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(11, 35, 25, 0.84);
-      backdrop-filter: blur(6px);
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: #fff8ec;
-      z-index: 55;
-      text-align: center;
-      padding: 20px;
-    }
-
-    .draw-overlay.open {
-      display: flex;
-    }
-
-    .spinner-gift {
-      font-size: 72px;
-      animation: shakeSpin 0.55s ease-in-out infinite;
-      margin-bottom: 14px;
-    }
-
-    @keyframes shakeSpin {
-      0% { transform: scale(1) rotate(-12deg); }
-      50% { transform: scale(1.16) rotate(12deg); }
-      100% { transform: scale(1) rotate(-12deg); }
-    }
-
-    /* Online sync bar & modal controls */
-    .sync-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      margin-top: 12px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 240, 210, 0.34);
-      background: rgba(255, 250, 242, 0.14);
-      color: #fff8ec;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.18s ease, transform 0.12s ease;
-      font-family: inherit;
-    }
-
-    .sync-pill:hover {
-      background: rgba(255, 250, 242, 0.24);
-    }
-
-    .sync-pill:active {
-      transform: scale(0.97);
-    }
-
-    .sync-pill.online {
-      background: rgba(34, 150, 96, 0.28);
-      border-color: rgba(134, 239, 172, 0.55);
-      color: #dcfce7;
-    }
-
-    .sync-pill.error {
-      background: rgba(180, 35, 44, 0.34);
-      border-color: rgba(252, 165, 165, 0.6);
-      color: #fee2e2;
-    }
-
-    .sync-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #fbbf24;
-      flex-shrink: 0;
-    }
-
-    .sync-pill.online .sync-dot {
-      background: #4ade80;
-      box-shadow: 0 0 8px rgba(74, 222, 128, 0.85);
-    }
-
-    .sync-pill.error .sync-dot {
-      background: #f87171;
-    }
-
-    .sync-form {
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .sync-input {
-      width: 100%;
       height: 42px;
       border-radius: 10px;
       border: 1.5px solid #dfd1bd;
@@ -1409,10 +953,10 @@
     <header class="brand-header">
       <div class="brand-badge">🎄 2026 CHRISTMAS GIFT EXCHANGE</div>
       <h1>聖誕交換禮物｜猜注音抽選</h1>
-      <p class="brand-subtitle">知道自己送誰，不知道誰送我 ✨ 保證不抽到自己、不倆倆互送（單一 4 人循環）。</p>
+      <p class="brand-subtitle">知道自己送誰，不知道誰送我 ✨ 保證不抽到自己、不倆倆互送（單一 5 人循環）。</p>
       <button id="btn-sync-open" class="sync-pill" type="button">
         <span class="sync-dot"></span>
-        <span id="sync-pill-text">單機模式 · 點此開啟 4 人手機線上同步</span>
+        <span id="sync-pill-text">單機模式 · 點此開啟 5 人手機線上同步</span>
       </button>
     </header>
 
@@ -1421,7 +965,7 @@
       <div class="progress-wrap">
         <div class="progress-meta">
           <span id="phase-label">第一階段：輸入專屬注音</span>
-          <span id="progress-count">0 / 4 人已儲存</span>
+          <span id="progress-count">0 / 5 人已儲存</span>
         </div>
         <div class="progress-track">
           <div id="progress-fill" class="progress-fill"></div>
@@ -1432,11 +976,11 @@
 
       <div class="login-box">
         <label class="field-label" for="login-num-input">
-          <span id="login-title">輸入你的號碼 (1～4) 登入</span>
+          <span id="login-title">輸入你的號碼 (1～5) 登入</span>
           <span style="font-size:11.5px;font-weight:600;color:var(--text-muted);">互相保密</span>
         </label>
         <div class="input-row">
-          <input id="login-num-input" class="num-input" type="text" inputmode="numeric" maxlength="1" placeholder="1～4" autocomplete="off">
+          <input id="login-num-input" class="num-input" type="text" inputmode="numeric" maxlength="1" placeholder="1～5" autocomplete="off">
           <button id="btn-login" class="btn btn-red" type="button">進入</button>
         </div>
         <div class="quick-nums" id="quick-nums"></div>
@@ -1444,7 +988,7 @@
 
       <!-- Draw banner before draw -->
       <div id="draw-banner" class="draw-banner">
-        <p id="draw-banner-text">等 4 位都儲存好注音後，就可以按下抽選囉！</p>
+        <p id="draw-banner-text">等 5 位都儲存好注音後，就可以按下抽選囉！</p>
         <button id="btn-draw" class="btn btn-gold btn-block" type="button" disabled>
           🎁 按下抽選
         </button>
@@ -1452,9 +996,9 @@
 
       <!-- Drawn notice after draw -->
       <div id="drawn-notice" class="draw-banner ready hidden">
-        <p>🎉 已完成抽選！請輪流輸入自己的號碼 1～4，私下查看你要送誰與對方的注音（不會看到誰送你）。</p>
+        <p>🎉 已完成抽選！請輪流輸入自己的號碼 1～5，私下查看你要送誰與對方的注音（不會看到誰送你）。</p>
         <button id="btn-rules-info" class="btn btn-outline btn-block" type="button" style="height:40px;font-size:13px;">
-          ✅ 已確認：單一 4 人循環（無互送、無自抽）
+          ✅ 已確認：單一 5 人循環（無互送、無自抽）
         </button>
       </div>
     </section>
@@ -1563,7 +1107,7 @@
     <div class="modal-card">
       <div style="font-size:38px;margin-bottom:8px;">🎄</div>
       <h3 id="modal-reset-title">要重新開始嗎？</h3>
-      <p>這會清除目前所有人的注音紀錄與抽選結果，讓 4 位重新輸入與抽選。</p>
+      <p>這會清除目前所有人的注音紀錄與抽選結果，讓 5 位重新輸入與抽選。</p>
       <div class="btn-row">
         <button id="btn-reset-cancel" class="btn btn-outline" type="button">取消</button>
         <button id="btn-reset-confirm" class="btn btn-red" type="button">確定清除</button>
@@ -1576,7 +1120,7 @@
     <div class="modal-card">
       <div style="font-size:38px;margin-bottom:8px;">✨</div>
       <h3 id="modal-rules-title">配對規則保證</h3>
-      <p>系統採用<strong>單一 4 人循環演算法</strong>（例如 A→B→C→D→A），隨機從全部 6 種合法循環中抽出 1 種。<br><br>✅ 沒人抽到自己<br>✅ 沒人倆倆互相送禮<br>✅ 每個號碼各送 1 人、各收 1 人</p>
+      <p>系統採用<strong>單一 5 人循環演算法</strong>（例如 A→B→C→D→E→A），隨機從全部 24 種合法循環中抽出 1 種。<br><br>✅ 沒人抽到自己<br>✅ 沒人倆倆互相送禮<br>✅ 每個號碼各送 1 人、各收 1 人</p>
       <button id="btn-rules-close" class="btn btn-green btn-block" type="button">我知道了</button>
     </div>
   </div>
@@ -1585,8 +1129,8 @@
   <div id="modal-sync" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sync-title">
     <div class="modal-card" style="max-width:430px;">
       <div style="font-size:34px;margin-bottom:6px;">📲</div>
-      <h3 id="modal-sync-title">4 人手機線上同步設定</h3>
-      <p style="margin-bottom:12px;">接上你的 Firebase Realtime Database，就能讓 4 個人各自用手機即時同步注音與抽選結果。</p>
+      <h3 id="modal-sync-title">5 人手機線上同步設定</h3>
+      <p style="margin-bottom:12px;">接上你的 Firebase Realtime Database，就能讓 5 個人各自用手機即時同步注音與抽選結果。</p>
 
       <div class="sync-form">
         <div>
@@ -1606,7 +1150,7 @@
 
       <div id="sync-share-box" class="hidden">
         <div class="field-label" style="margin-bottom:4px;">
-          <span>分享給其他 3 位的自動連線連結</span>
+          <span>分享給其他 4 位的自動連線連結</span>
         </div>
         <div class="sync-share-row">
           <input id="sync-share-url" class="sync-input" type="text" readonly>
@@ -1641,7 +1185,8 @@
         { id: 1, name: "陳巧安" },
         { id: 2, name: "陳詩耘" },
         { id: 3, name: "黃翊豪" },
-        { id: 4, name: "劉恩圻" }
+        { id: 4, name: "劉恩圻" },
+        { id: 5, name: "徐正皓" }
       ];
 
       const ZHUYIN_GROUPS = [
@@ -1742,7 +1287,7 @@
           footerHint.textContent = syncErrorMsg || "雲端連線失敗，請檢查 Firebase 網址與讀寫權限";
           shareBox.classList.add("hidden");
         } else {
-          pillText.textContent = "單機模式 · 點此開啟 4 人手機線上同步";
+          pillText.textContent = "單機模式 · 點此開啟 5 人手機線上同步";
           footerHint.textContent = "進度會自動暫存在此裝置瀏覽器";
           shareBox.classList.add("hidden");
         }
@@ -1839,8 +1384,8 @@
 
       function defaultState() {
         return {
-          zhuyin: { 1: "", 2: "", 3: "", 4: "" },
-          saved: { 1: false, 2: false, 3: false, 4: false },
+          zhuyin: { 1: "", 2: "", 3: "", 4: "", 5: "" },
+          saved: { 1: false, 2: false, 3: false, 4: false, 5: false },
           drawn: false,
           assignments: null // { giverId: receiverId }
         };
@@ -1885,7 +1430,7 @@
       }
 
       /**
-       * Generate a uniformly random single 4-cycle:
+       * Generate a uniformly random single 5-cycle:
        * Guarantees:
        * - no self-assignment (i -> i forbidden)
        * - no 2-cycles / mutual swaps (a <-> b forbidden)
@@ -1925,12 +1470,12 @@
           phaseLabel.textContent = "第二階段：輪流登入查看結果";
           progressCount.textContent = "已抽選完成";
           progressFill.style.width = "100%";
-          loginTitle.textContent = "輸入號碼 (1～4) 查看送禮對象";
+          loginTitle.textContent = "輸入號碼 (1～5) 查看送禮對象";
         } else {
           phaseLabel.textContent = "第一階段：輪流輸入專屬注音";
-          progressCount.textContent = savedCount + " / 4 人已儲存";
-          progressFill.style.width = (savedCount / 4) * 100 + "%";
-          loginTitle.textContent = "輸入你的號碼 (1～4) 登入";
+          progressCount.textContent = savedCount + " / " + PARTICIPANTS.length + " 人已儲存";
+          progressFill.style.width = (savedCount / PARTICIPANTS.length) * 100 + "%";
+          loginTitle.textContent = "輸入你的號碼 (1～5) 登入";
         }
 
         const grid = document.getElementById("status-grid");
@@ -1991,12 +1536,12 @@
         } else {
           drawBanner.classList.remove("hidden");
           drawnNotice.classList.add("hidden");
-          const ready = savedCount === 4;
+          const ready = savedCount === PARTICIPANTS.length;
           drawBanner.classList.toggle("ready", ready);
           drawBtn.disabled = !ready;
           drawBannerText.textContent = ready
-            ? "🎉 4 位都儲存完畢！按下抽選，系統將隨機配對（無自抽、無互送）。"
-            : "還差 " + (4 - savedCount) + " 位儲存注音，4 人全部完成後即可按下抽選。";
+            ? "🎉 5 位都儲存完畢！按下抽選，系統將隨機配對（無自抽、無互送）。"
+            : "還差 " + (PARTICIPANTS.length - savedCount) + " 位儲存注音，5 人全部完成後即可按下抽選。";
         }
       }
 
@@ -2117,8 +1662,8 @@
         const input = document.getElementById("login-num-input");
         const raw = input.value.trim();
         const num = Number(raw);
-        if (!/^[1-4]$/.test(raw) || !getParticipant(num)) {
-          showToast("請輸入 1 到 4 的號碼喔！");
+        if (!/^[1-5]$/.test(raw) || !getParticipant(num)) {
+          showToast("請輸入 1 到 5 的號碼喔！");
           input.focus();
           return;
         }
@@ -2179,9 +1724,9 @@
           currentUserId = null;
           renderLobby();
           switchView("lobby");
-          const left = 4 - countSaved();
+          const left = PARTICIPANTS.length - countSaved();
           if (left === 0) {
-            showToast(savedUser.name + " 已儲存！4 位都完成了，可以抽選囉 🎁");
+            showToast(savedUser.name + " 已儲存！5 位都完成了，可以抽選囉 🎁");
           } else {
             showToast(savedUser.name + " 已保密儲存！還剩 " + left + " 位");
           }
@@ -2197,8 +1742,8 @@
       }
 
       function handleDraw() {
-        if (countSaved() !== 4) {
-          showToast("需要 4 位都儲存好注音才能抽選喔！");
+        if (countSaved() !== PARTICIPANTS.length) {
+          showToast("需要 5 位都儲存好注音才能抽選喔！");
           return;
         }
         const overlay = document.getElementById("draw-overlay");
@@ -2488,7 +2033,7 @@
         const url = shareInput.value;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(() => {
-            showToast("已複製連線連結，傳給其他 3 位即可同步！");
+            showToast("已複製連線連結，傳給其他 4 位即可同步！");
           }).catch(() => fallbackCopy(shareInput));
         } else {
           fallbackCopy(shareInput);
@@ -2499,7 +2044,7 @@
         try {
           inputEl.select();
           document.execCommand("copy");
-          showToast("已複製連線連結，傳給其他 3 位即可同步！");
+          showToast("已複製連線連結，傳給其他 4 位即可同步！");
         } catch (err) {
           showToast("請長按上方連結手動複製");
         }
